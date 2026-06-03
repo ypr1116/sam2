@@ -1,0 +1,28 @@
+{
+  "objects": [
+    {
+      "name": "truck_whole",
+      "rounds": [
+        {
+          "box": [90, 260, 1700, 850]
+        }
+      ]
+    },
+    {
+      "name": "front_wheel",
+      "rounds": [
+        {
+          "points": [[1480, 720, 1]]
+        }
+      ]
+    },
+    {
+      "name": "rear_wheel",
+      "rounds": [
+        {
+          "points": [[580, 760, 1]]
+        }
+      ]
+    }
+  ]
+}
