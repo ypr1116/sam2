@@ -1,0 +1,31 @@
+{
+  "objects": [
+    {
+      "name": "grocery_bags_group",
+      "rounds": [
+        {
+          "box": [360, 145, 650, 345]
+        }
+      ]
+    },
+    {
+      "name": "leafy_greens_package",
+      "rounds": [
+        {
+          "points": [[545, 166, 1]]
+        }
+      ]
+    },
+    {
+      "name": "left_paper_bag_refined",
+      "rounds": [
+        {
+          "points": [[415, 255, 1]]
+        },
+        {
+          "points": [[415, 255, 1], [388, 314, 1], [482, 255, 0], [540, 255, 0]]
+        }
+      ]
+    }
+  ]
+}
